@@ -20,9 +20,7 @@
 <br>
 
 ## 🌐 Socials:
-<div align="center">
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/___khoirulhudaa?evlk=azh0amc2MmUxNHNm)
-<div>
 
 ### 💻 Technologies I'm Learning
 
